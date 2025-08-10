@@ -21,7 +21,7 @@ This preference is stored using Apple's standard AppStorage framework and never 
 
 ## Contact
 If you have questions about this privacy policy, please contact:
-torres.marco@live.com
+mvrco.tc@gmail.com
 
 ## Changes
 Any updates to this privacy policy will be posted on this page.
