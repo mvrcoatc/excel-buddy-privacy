@@ -1,2 +1,2 @@
-# excel-buddy-privacy
-Privacy Policy for Excel Buddy
+# Spreadsheet-buddy-privacy
+Privacy Policy for Spreadsheet Buddy
